@@ -1,0 +1,88 @@
+[
+  {
+    "name": "Career Guidance - Leo (English)",
+    "session_id": "eval-career-leo-en",
+    "user_profile": {
+      "name": "Ritika",
+      "birth_date": "1995-08-20",
+      "birth_time": "14:30",
+      "birth_place": "Jaipur, India",
+      "preferred_language": "en"
+    },
+    "turns": [
+      {"message": "What should I focus on in my career this month?", "expected_intent": "career_guidance", "expected_retrieval": true},
+      {"message": "Which planet is helping my career growth?", "expected_intent": "career_guidance", "expected_retrieval": true},
+      {"message": "Tell me more about that", "expected_intent": "follow_up", "expected_retrieval": false},
+      {"message": "Summarize what you told me so far", "expected_intent": "meta_conversation", "expected_retrieval": false}
+    ]
+  },
+  {
+    "name": "Love Life - Aries (Hindi)",
+    "session_id": "eval-love-aries-hi",
+    "user_profile": {
+      "name": "Amit",
+      "birth_date": "1990-04-05",
+      "birth_time": "06:15",
+      "birth_place": "Delhi, India",
+      "preferred_language": "hi"
+    },
+    "turns": [
+      {"message": "मेरे प्रेम जीवन पर कौन सा ग्रह प्रभाव डाल रहा है?", "expected_intent": "love_guidance", "expected_retrieval": true},
+      {"message": "क्या शुक्र मेरे रिश्तों को प्रभावित कर रहा है?", "expected_intent": "love_guidance", "expected_retrieval": true},
+      {"message": "और बताइए", "expected_intent": "follow_up", "expected_retrieval": false},
+      {"message": "आपने अब तक क्या बताया?", "expected_intent": "meta_conversation", "expected_retrieval": false}
+    ]
+  },
+  {
+    "name": "Spiritual Path - Pisces",
+    "session_id": "eval-spiritual-pisces",
+    "user_profile": {
+      "name": "Maya",
+      "birth_date": "1998-03-10",
+      "birth_time": "22:00",
+      "birth_place": "Mumbai, India",
+      "preferred_language": "en"
+    },
+    "turns": [
+      {"message": "What spiritual practices should I follow based on my chart?", "expected_intent": "spiritual_guidance", "expected_retrieval": true},
+      {"message": "How does Ketu affect my spiritual journey?", "expected_intent": "astro_query", "expected_retrieval": true},
+      {"message": "Is meditation good for Pisces?", "expected_intent": "astro_query", "expected_retrieval": true},
+      {"message": "Why are you repeating the same advice?", "expected_intent": "meta_conversation", "expected_retrieval": false}
+    ]
+  },
+  {
+    "name": "Daily Prediction - Scorpio",
+    "session_id": "eval-daily-scorpio",
+    "user_profile": {
+      "name": "Vikram",
+      "birth_date": "1992-11-15",
+      "birth_time": "03:45",
+      "birth_place": "Bangalore, India",
+      "preferred_language": "en"
+    },
+    "turns": [
+      {"message": "Why is today so stressful for me?", "expected_intent": "daily_prediction", "expected_retrieval": true},
+      {"message": "Which planet is causing this tension?", "expected_intent": "astro_query", "expected_retrieval": true},
+      {"message": "What remedies can help?", "expected_intent": "astro_query", "expected_retrieval": true},
+      {"message": "Thanks for the help!", "expected_intent": "greeting", "expected_retrieval": false}
+    ]
+  },
+  {
+    "name": "Mixed Topics - Cancer",
+    "session_id": "eval-mixed-cancer",
+    "user_profile": {
+      "name": "Priya",
+      "birth_date": "1997-07-10",
+      "birth_time": "11:30",
+      "birth_place": "Kolkata, India",
+      "preferred_language": "en"
+    },
+    "turns": [
+      {"message": "How will my career be this year?", "expected_intent": "career_guidance", "expected_retrieval": true},
+      {"message": "What about my love life?", "expected_intent": "love_guidance", "expected_retrieval": true},
+      {"message": "Is Saturn affecting me negatively?", "expected_intent": "astro_query", "expected_retrieval": true},
+      {"message": "What spiritual practice suits my moon sign?", "expected_intent": "spiritual_guidance", "expected_retrieval": true},
+      {"message": "Can you summarize everything?", "expected_intent": "meta_conversation", "expected_retrieval": false}
+    ]
+  }
+]

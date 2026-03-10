@@ -1,0 +1,53 @@
+[
+  {
+    "name": "History-A Career to Meta",
+    "session_id": "assessment-history-a",
+    "user_profile": {
+      "name": "Ritika",
+      "birth_date": "1995-08-20",
+      "birth_time": "14:30",
+      "birth_place": "Jaipur, India",
+      "preferred_language": "en"
+    },
+    "turns": [
+      {
+        "message": "I feel blocked in my career this quarter. What should I prioritize first?",
+        "expected_intent": "career_guidance",
+        "expected_retrieval": true
+      },
+      {
+        "message": "Give me one weekly ritual and one practical action I should follow.",
+        "expected_intent": "follow_up",
+        "expected_retrieval": false
+      },
+      {
+        "message": "Summarize your advice in 3 bullets and what to avoid.",
+        "expected_intent": "meta_conversation",
+        "expected_retrieval": false
+      }
+    ]
+  },
+  {
+    "name": "History-B Hindi Love and Spiritual",
+    "session_id": "assessment-history-b",
+    "user_profile": {
+      "name": "Amit",
+      "birth_date": "1990-04-05",
+      "birth_time": "06:15",
+      "birth_place": "Delhi, India",
+      "preferred_language": "hi"
+    },
+    "turns": [
+      {
+        "message": "मेरे रिश्ते में बार-बार गलतफहमी क्यों हो रही है?",
+        "expected_intent": "love_guidance",
+        "expected_retrieval": true
+      },
+      {
+        "message": "क्या मेरे लिए कोई आध्यात्मिक अभ्यास मदद करेगा?",
+        "expected_intent": "spiritual_guidance",
+        "expected_retrieval": true
+      }
+    ]
+  }
+]

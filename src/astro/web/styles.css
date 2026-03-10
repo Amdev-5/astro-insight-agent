@@ -1,0 +1,241 @@
+:root {
+  --bg: #f2f6f9;
+  --panel: #ffffff;
+  --ink: #0f2b36;
+  --muted: #54707a;
+  --line: #d4e2e7;
+  --brand: #0f9d95;
+  --brand-strong: #0a6d67;
+  --warn: #b0581b;
+  --shadow: 0 20px 45px rgba(9, 53, 62, 0.14);
+  --radius: 16px;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  font-family: "Avenir Next", "Trebuchet MS", "Segoe UI", sans-serif;
+  color: var(--ink);
+  background: linear-gradient(140deg, #e6eef2 0%, #f9f4eb 100%);
+  overflow-x: hidden;
+}
+
+.bg-orb {
+  position: fixed;
+  border-radius: 999px;
+  filter: blur(10px);
+  pointer-events: none;
+  z-index: -1;
+}
+
+.orb-a {
+  width: 320px;
+  height: 320px;
+  top: -90px;
+  right: -110px;
+  background: rgba(15, 157, 149, 0.18);
+}
+
+.orb-b {
+  width: 260px;
+  height: 260px;
+  bottom: -70px;
+  left: -70px;
+  background: rgba(222, 150, 61, 0.16);
+}
+
+.app-shell {
+  max-width: 1380px;
+  margin: 0 auto;
+  padding: 24px;
+}
+
+.topbar h1 {
+  margin: 0;
+  font-size: 34px;
+  letter-spacing: 0.3px;
+}
+
+.topbar p {
+  margin: 8px 0 18px;
+  color: var(--muted);
+}
+
+.layout {
+  display: grid;
+  grid-template-columns: 300px minmax(520px, 1fr) 320px;
+  gap: 16px;
+}
+
+.panel {
+  background: var(--panel);
+  border: 1px solid var(--line);
+  border-radius: var(--radius);
+  box-shadow: var(--shadow);
+  padding: 16px;
+}
+
+.panel h2 {
+  margin: 0 0 12px;
+  font-size: 18px;
+}
+
+label {
+  display: block;
+  font-size: 12px;
+  color: var(--muted);
+  margin: 10px 0 8px;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  margin-top: 4px;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px 12px;
+  font: inherit;
+  color: var(--ink);
+  background: #fff;
+}
+
+textarea {
+  resize: vertical;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: none;
+  border-color: var(--brand);
+  box-shadow: 0 0 0 3px rgba(15, 157, 149, 0.15);
+}
+
+.button-row {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 8px;
+  margin-top: 10px;
+}
+
+.btn {
+  border: 0;
+  border-radius: 10px;
+  padding: 11px 12px;
+  font-weight: 700;
+  cursor: pointer;
+  transition: transform 120ms ease, opacity 120ms ease;
+}
+
+.btn:hover {
+  transform: translateY(-1px);
+}
+
+.btn:disabled {
+  opacity: 0.55;
+  cursor: not-allowed;
+}
+
+.btn.primary {
+  background: linear-gradient(135deg, var(--brand), var(--brand-strong));
+  color: #fff;
+}
+
+.btn.ghost {
+  background: #edf5f7;
+  color: var(--ink);
+}
+
+.chat {
+  display: grid;
+  grid-template-rows: 1fr auto;
+  min-height: 640px;
+}
+
+.chat-window {
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  padding: 14px;
+  overflow-y: auto;
+  background: linear-gradient(180deg, #fdfefe 0%, #f8fcfd 100%);
+}
+
+.empty-chat {
+  color: var(--muted);
+  margin: 0;
+}
+
+.message {
+  max-width: 90%;
+  margin: 8px 0;
+  padding: 11px 13px;
+  border-radius: 12px;
+  line-height: 1.4;
+  white-space: pre-wrap;
+  animation: rise 180ms ease;
+}
+
+.message.user {
+  margin-left: auto;
+  background: #e2f2f1;
+  border: 1px solid #c8e6e3;
+}
+
+.message.assistant {
+  margin-right: auto;
+  background: #fff2df;
+  border: 1px solid #f6debc;
+}
+
+.composer {
+  display: grid;
+  grid-template-columns: 1fr 130px;
+  gap: 10px;
+  padding-top: 12px;
+}
+
+.status-box {
+  margin: 10px 0 0;
+  min-height: 90px;
+  max-height: 260px;
+  overflow: auto;
+  white-space: pre-wrap;
+  background: #f6fafb;
+  border: 1px solid var(--line);
+  border-radius: 10px;
+  padding: 10px;
+  font-size: 12px;
+  color: var(--ink);
+}
+
+.status-box.warn {
+  border-color: #e3b38b;
+  background: #fff5eb;
+  color: var(--warn);
+}
+
+@keyframes rise {
+  from {
+    transform: translateY(8px);
+    opacity: 0;
+  }
+  to {
+    transform: translateY(0);
+    opacity: 1;
+  }
+}
+
+@media (max-width: 1180px) {
+  .layout {
+    grid-template-columns: 1fr;
+  }
+
+  .chat {
+    min-height: 520px;
+  }
+}

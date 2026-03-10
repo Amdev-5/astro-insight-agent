@@ -1,0 +1,67 @@
+## Vedic Astrology - Core Principles and Knowledge
+
+### Introduction to Vedic Astrology (Jyotish)
+Vedic astrology, known as Jyotish Shastra, is an ancient Indian system of astronomy and astrology. Unlike Western astrology which uses the tropical zodiac, Vedic astrology uses the sidereal zodiac, accounting for the precession of equinoxes. This creates approximately a 23-degree difference between the two systems, meaning your Vedic sun sign may differ from your Western sun sign.
+
+### The 12 Houses (Bhavas)
+- **1st House (Lagna/Ascendant)**: Self, personality, physical body, overall life direction. The most important house in the chart.
+- **2nd House (Dhana)**: Wealth, family, speech, food habits, early education, face and eyes.
+- **3rd House (Sahaja)**: Courage, siblings, short travel, communication, skills, efforts.
+- **4th House (Sukha)**: Home, mother, emotional peace, vehicles, property, inner happiness.
+- **5th House (Putra)**: Children, creativity, intelligence, romance, past life merit, education.
+- **6th House (Ripu)**: Enemies, diseases, debts, service, daily routine, obstacles.
+- **7th House (Kalatra)**: Marriage, partnerships, business relationships, public dealings.
+- **8th House (Ayu)**: Longevity, transformation, hidden things, inheritance, occult, sudden events.
+- **9th House (Dharma)**: Fortune, higher education, father, guru, religion, long-distance travel, dharma.
+- **10th House (Karma)**: Career, reputation, authority, public image, achievements, father's status.
+- **11th House (Labha)**: Gains, income, friends, social networks, fulfillment of desires, elder siblings.
+- **12th House (Vyaya)**: Losses, expenses, foreign lands, spirituality, moksha, sleep, isolation.
+
+### Planetary Periods (Dashas)
+The Vimshottari Dasha system is the primary timing technique in Vedic astrology. It divides life into planetary periods:
+- **Sun Dasha**: 6 years — Focus on authority, father, government, and self-identity.
+- **Moon Dasha**: 10 years — Emotions, mother, public life, and mental well-being.
+- **Mars Dasha**: 7 years — Energy, courage, property, siblings, and physical vitality.
+- **Rahu Dasha**: 18 years — Major life changes, foreign connections, obsessions, unconventional paths.
+- **Jupiter Dasha**: 16 years — Growth, wisdom, wealth, children, and spiritual development.
+- **Saturn Dasha**: 19 years — Hard work, discipline, delays, karmic lessons, and eventual rewards.
+- **Mercury Dasha**: 17 years — Communication, business, intellect, and adaptability.
+- **Ketu Dasha**: 7 years — Spiritual growth, detachment, confusion, and past-life connections.
+- **Venus Dasha**: 20 years — Love, luxury, creativity, marriage, and material comforts.
+
+### Transits (Gochar)
+Transits describe the current movement of planets through the zodiac and their effects on your natal chart:
+- **Saturn Transit (Sade Sati)**: When Saturn transits through the 12th, 1st, and 2nd houses from your Moon sign (7.5 years total), it brings significant life challenges and transformation. This is one of the most important transits in Vedic astrology.
+- **Jupiter Transit**: Jupiter changes signs approximately every year. Its transit through favorable houses (1, 5, 7, 9, 11 from Moon) brings growth and opportunities.
+- **Rahu-Ketu Transit**: The nodal axis changes signs every 18 months, bringing karmic themes related to the houses they transit through.
+
+### Yogas (Planetary Combinations)
+Special planetary combinations that create specific life patterns:
+- **Raj Yoga**: Combination of Kendra (1,4,7,10) and Trikona (1,5,9) lords — brings power and success.
+- **Dhana Yoga**: Combination of wealth-giving houses (2,5,9,11) — brings financial prosperity.
+- **Gajakesari Yoga**: Jupiter in Kendra from Moon — brings wisdom, wealth, and social recognition.
+- **Viparita Raj Yoga**: Lords of 6th, 8th, 12th in each other's houses — brings success through adversity.
+
+### Nakshatras (Lunar Mansions)
+The 27 nakshatras divide the zodiac into 13°20' segments, each with unique qualities:
+- **Ashwini** (0°-13°20' Aries): Fast-moving, healing energy, new beginnings. Deity: Ashwini Kumaras.
+- **Bharani** (13°20'-26°40' Aries): Strong willpower, transformation, creation and destruction. Deity: Yama.
+- **Krittika** (26°40' Aries - 10° Taurus): Fiery energy, truth-seeker, protector, purification. Deity: Agni.
+- **Rohini** (10°-23°20' Taurus): Creativity, beauty, fertility, material abundance. Deity: Brahma.
+- **Mrigashira** (23°20' Taurus - 6°40' Gemini): Searching, curious, gentle, research-oriented. Deity: Soma.
+- **Ardra** (6°40'-20° Gemini): Storms, transformation, intellectual brilliance, destruction before renewal. Deity: Rudra.
+- **Punarvasu** (20° Gemini - 3°20' Cancer): Return of light, renewal, optimism, nurturing. Deity: Aditi.
+- **Pushya** (3°20'-16°40' Cancer): Most auspicious nakshatra, nourishing, spiritual, protective. Deity: Brihaspati.
+- **Ashlesha** (16°40'-30° Cancer): Kundalini energy, mystical, hypnotic, transformation. Deity: Nagas.
+- **Magha** (0°-13°20' Leo): Royal authority, ancestors, power, legacy. Deity: Pitris.
+- **Purva Phalguni** (13°20'-26°40' Leo): Creativity, romance, luxury, relaxation. Deity: Bhaga.
+- **Uttara Phalguni** (26°40' Leo - 10° Virgo): Service, friendship, patronage, healing. Deity: Aryaman.
+
+### Remedial Measures
+Vedic astrology offers remedies to mitigate challenging planetary influences:
+- **Mantras**: Specific sound vibrations for each planet to strengthen or pacify their energy.
+- **Gemstones**: Each planet has an associated gemstone that amplifies its positive energy when worn correctly.
+- **Charity (Daan)**: Donating specific items associated with a planet on its designated day.
+- **Fasting (Vrat)**: Fasting on specific days associated with planets to purify their influence.
+- **Yagya/Havan**: Fire rituals performed to invoke planetary blessings.
+- **Yantra**: Sacred geometric diagrams that channel planetary energy.

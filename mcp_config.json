@@ -1,0 +1,13 @@
+{
+  "mcpServers": {
+    "astro-insight-agent": {
+      "command": "python",
+      "args": ["-m", "src.astro.mcp_server"],
+      "cwd": "/Users/siketyson/Desktop/MyNaksh/astro-insight-agent",
+      "env": {
+        "LLM_PROVIDER": "gemini",
+        "GEMINI_API_KEY": "YOUR_KEY_HERE"
+      }
+    }
+  }
+}

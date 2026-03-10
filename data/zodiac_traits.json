@@ -1,0 +1,134 @@
+{
+  "Aries": {
+    "element": "Fire",
+    "ruling_planet": "Mars",
+    "date_range": "March 21 - April 19",
+    "personality": "Bold, energetic, initiator, competitive. Aries natives are natural-born leaders who thrive on challenge and adventure. They possess a fiery determination that drives them to be first in everything they do.",
+    "strengths": "Leadership, courage, action-oriented, optimism, confidence, enthusiasm, honesty, passionate.",
+    "challenges": "Impatient, impulsive, short-tempered, aggressive, confrontational.",
+    "career_fit": "Entrepreneurship, military, sports, emergency services, sales, leadership roles. Aries excels in fast-paced environments where quick decisions are valued.",
+    "love_style": "Passionate, direct, and adventurous in love. Aries falls hard and fast but needs excitement and independence in relationships.",
+    "compatibility": ["Leo", "Sagittarius", "Gemini", "Aquarius"]
+  },
+  "Taurus": {
+    "element": "Earth",
+    "ruling_planet": "Venus",
+    "date_range": "April 20 - May 20",
+    "personality": "Reliable, grounded, loyal, beauty-loving. Taurus natives value stability, comfort, and the finer things in life. They are deeply sensual and appreciate art, music, and nature.",
+    "strengths": "Patience, practicality, determination, reliability, devotion, responsibility.",
+    "challenges": "Stubbornness, resistance to change, possessiveness, materialism.",
+    "career_fit": "Finance, agriculture, art, music, real estate, culinary arts. Taurus thrives in stable environments with tangible rewards.",
+    "love_style": "Devoted, sensual, and committed. Taurus seeks long-term stability and expresses love through physical affection and acts of service.",
+    "compatibility": ["Virgo", "Capricorn", "Cancer", "Pisces"]
+  },
+  "Gemini": {
+    "element": "Air",
+    "ruling_planet": "Mercury",
+    "date_range": "May 21 - June 20",
+    "personality": "Curious, expressive, adaptable, witty. Gemini natives are the communicators of the zodiac, constantly seeking new information and social connections. Their dual nature gives them remarkable versatility.",
+    "strengths": "Communication, creativity, social intelligence, adaptability, quick learning, versatility.",
+    "challenges": "Inconsistency, restlessness, superficiality, indecisiveness, nervous energy.",
+    "career_fit": "Journalism, writing, teaching, marketing, technology, public relations. Gemini excels in roles requiring communication and mental agility.",
+    "love_style": "Intellectually stimulating, playful, and communicative. Gemini needs mental connection and variety in relationships.",
+    "compatibility": ["Libra", "Aquarius", "Aries", "Leo"]
+  },
+  "Cancer": {
+    "element": "Water",
+    "ruling_planet": "Moon",
+    "date_range": "June 21 - July 22",
+    "personality": "Nurturing, intuitive, protective, emotional. Cancer natives are deeply connected to home, family, and emotional security. They possess remarkable intuition and empathy.",
+    "strengths": "Loyalty, emotional depth, intuition, nurturing, tenacity, imagination.",
+    "challenges": "Moodiness, insecurity, over-sensitivity, clinginess, tendency to hold grudges.",
+    "career_fit": "Healthcare, social work, hospitality, real estate, teaching, counseling. Cancer thrives in caregiving and nurturing roles.",
+    "love_style": "Deeply emotional, protective, and devoted. Cancer creates a warm, secure home environment and values emotional intimacy above all.",
+    "compatibility": ["Scorpio", "Pisces", "Taurus", "Virgo"]
+  },
+  "Leo": {
+    "element": "Fire",
+    "ruling_planet": "Sun",
+    "date_range": "July 23 - August 22",
+    "personality": "Charismatic, confident, generous, dramatic. Leo natives are natural performers who radiate warmth and creativity. They have a magnetic presence and a deep need for recognition and appreciation.",
+    "strengths": "Creativity, leadership, generosity, warmth, confidence, loyalty, ambition.",
+    "challenges": "Arrogance, stubbornness, need for attention, domineering, inflexibility.",
+    "career_fit": "Entertainment, politics, management, creative arts, education, luxury brands. Leo excels in roles that allow self-expression and leadership.",
+    "love_style": "Romantic, grand, and loyal. Leo loves with their whole heart and expects the same level of devotion and admiration in return.",
+    "compatibility": ["Aries", "Sagittarius", "Gemini", "Libra"]
+  },
+  "Virgo": {
+    "element": "Earth",
+    "ruling_planet": "Mercury",
+    "date_range": "August 23 - September 22",
+    "personality": "Analytical, meticulous, practical, helpful. Virgo natives are the perfectionists of the zodiac, with an eye for detail and a desire to be of service. They approach life with logic and precision.",
+    "strengths": "Attention to detail, analytical mind, reliability, modesty, practicality, diligence.",
+    "challenges": "Over-critical, perfectionism, worry, shyness, all work and no play.",
+    "career_fit": "Healthcare, research, editing, accounting, data analysis, nutrition. Virgo excels in roles requiring precision and analytical thinking.",
+    "love_style": "Thoughtful, devoted, and practical. Virgo shows love through acts of service and attention to their partner's needs.",
+    "compatibility": ["Taurus", "Capricorn", "Cancer", "Scorpio"]
+  },
+  "Libra": {
+    "element": "Air",
+    "ruling_planet": "Venus",
+    "date_range": "September 23 - October 22",
+    "personality": "Diplomatic, harmonious, social, fair-minded. Libra natives seek balance and beauty in all areas of life. They are natural mediators who value partnership and cooperation.",
+    "strengths": "Diplomacy, fairness, social grace, cooperation, artistic sense, idealism.",
+    "challenges": "Indecisiveness, people-pleasing, avoidance of conflict, superficiality.",
+    "career_fit": "Law, diplomacy, design, counseling, human resources, art curation. Libra excels in roles requiring negotiation and aesthetic judgment.",
+    "love_style": "Romantic, partnership-oriented, and harmonious. Libra seeks an equal partner and creates beautiful, balanced relationships.",
+    "compatibility": ["Gemini", "Aquarius", "Leo", "Sagittarius"]
+  },
+  "Scorpio": {
+    "element": "Water",
+    "ruling_planet": "Mars/Pluto",
+    "date_range": "October 23 - November 21",
+    "personality": "Intense, passionate, resourceful, secretive. Scorpio natives are the most intense sign of the zodiac, with a penetrating insight into human nature and a drive for transformation.",
+    "strengths": "Determination, resourcefulness, loyalty, passion, intuition, strategic thinking.",
+    "challenges": "Jealousy, secrecy, manipulation, obsessiveness, vindictiveness.",
+    "career_fit": "Investigation, psychology, surgery, research, finance, crisis management. Scorpio excels in roles requiring depth and intensity.",
+    "love_style": "All-or-nothing, deeply passionate, and transformative. Scorpio forms intense emotional bonds and values loyalty above all.",
+    "compatibility": ["Cancer", "Pisces", "Virgo", "Capricorn"]
+  },
+  "Sagittarius": {
+    "element": "Fire",
+    "ruling_planet": "Jupiter",
+    "date_range": "November 22 - December 21",
+    "personality": "Adventurous, optimistic, philosophical, freedom-loving. Sagittarius natives are the explorers and philosophers of the zodiac, driven by a quest for knowledge and meaning.",
+    "strengths": "Optimism, generosity, idealism, great sense of humor, adventurous spirit, honesty.",
+    "challenges": "Restlessness, tactlessness, over-promising, irresponsibility, impatience.",
+    "career_fit": "Travel, education, publishing, philosophy, sports, international business. Sagittarius excels in roles offering freedom and intellectual stimulation.",
+    "love_style": "Adventurous, honest, and freedom-loving. Sagittarius needs a partner who shares their love of exploration and respects their independence.",
+    "compatibility": ["Aries", "Leo", "Libra", "Aquarius"]
+  },
+  "Capricorn": {
+    "element": "Earth",
+    "ruling_planet": "Saturn",
+    "date_range": "December 22 - January 19",
+    "personality": "Ambitious, disciplined, responsible, strategic. Capricorn natives are the builders of the zodiac, with a long-term vision and the patience to achieve their goals methodically.",
+    "strengths": "Discipline, responsibility, self-control, management ability, professionalism.",
+    "challenges": "Pessimism, workaholic tendencies, rigidity, emotional detachment, status-obsession.",
+    "career_fit": "Corporate leadership, government, engineering, architecture, finance. Capricorn excels in structured environments with clear hierarchies.",
+    "love_style": "Loyal, committed, and provider-oriented. Capricorn builds relationships like they build careers — with long-term stability in mind.",
+    "compatibility": ["Taurus", "Virgo", "Scorpio", "Pisces"]
+  },
+  "Aquarius": {
+    "element": "Air",
+    "ruling_planet": "Saturn/Uranus",
+    "date_range": "January 20 - February 18",
+    "personality": "Innovative, humanitarian, independent, unconventional. Aquarius natives are the visionaries of the zodiac, always thinking about the future and how to improve the world.",
+    "strengths": "Innovation, humanitarianism, independence, intellectual brilliance, originality.",
+    "challenges": "Emotional detachment, stubbornness, unpredictability, aloofness, rebellion.",
+    "career_fit": "Technology, social activism, science, aviation, astrology, NGOs. Aquarius excels in roles that allow them to innovate and make a difference.",
+    "love_style": "Intellectually stimulating, independent, and unconventional. Aquarius values friendship in love and needs freedom within commitment.",
+    "compatibility": ["Gemini", "Libra", "Aries", "Sagittarius"]
+  },
+  "Pisces": {
+    "element": "Water",
+    "ruling_planet": "Jupiter/Neptune",
+    "date_range": "February 19 - March 20",
+    "personality": "Compassionate, artistic, intuitive, dreamy. Pisces natives are the most spiritually attuned sign, with a deep connection to the unseen world and a boundless empathy for others.",
+    "strengths": "Compassion, artistic talent, intuition, wisdom, gentleness, musical ability.",
+    "challenges": "Escapism, over-sensitivity, victim mentality, idealism, indecisiveness.",
+    "career_fit": "Arts, music, healing, spirituality, film, charity work. Pisces excels in roles that allow creative expression and helping others.",
+    "love_style": "Deeply romantic, empathetic, and selfless. Pisces loves unconditionally and often puts their partner's needs above their own.",
+    "compatibility": ["Cancer", "Scorpio", "Taurus", "Capricorn"]
+  }
+}

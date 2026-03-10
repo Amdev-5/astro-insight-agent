@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Astro Console UI</title>
+  <link rel="stylesheet" href="/ui/static/styles.css">
+</head>
+<body>
+  <div class="bg-orb orb-a"></div>
+  <div class="bg-orb orb-b"></div>
+
+  <main class="app-shell">
+    <header class="topbar">
+      <h1>Astro Insight Console</h1>
+      <p>FastAPI-native chat frontend with session memory and report workflow.</p>
+    </header>
+
+    <section class="layout">
+      <aside class="panel controls">
+        <h2>Session Setup</h2>
+        <label>API Base URL
+          <input id="apiBaseUrl" type="text" placeholder="Defaults to current backend origin" />
+        </label>
+        <label>Session ID
+          <input id="sessionId" type="text" placeholder="auto-generated if empty" />
+        </label>
+        <label>Name
+          <input id="name" type="text" value="Ritika" />
+        </label>
+        <label>Birth Date (YYYY-MM-DD)
+          <input id="birthDate" type="text" value="1995-08-20" />
+        </label>
+        <label>Birth Time (HH:MM)
+          <input id="birthTime" type="text" value="14:30" />
+        </label>
+        <label>Birth Place
+          <input id="birthPlace" type="text" value="Jaipur, India" />
+        </label>
+        <label>Language
+          <select id="language">
+            <option value="en" selected>English</option>
+            <option value="hi">Hindi</option>
+          </select>
+        </label>
+        <div class="button-row">
+          <button id="healthBtn" class="btn ghost">Health</button>
+          <button id="clearBtn" class="btn ghost">Clear Session</button>
+        </div>
+        <pre id="healthOut" class="status-box">Press Health to verify backend.</pre>
+      </aside>
+
+      <section class="panel chat">
+        <div id="chatWindow" class="chat-window"></div>
+        <div class="composer">
+          <textarea id="messageInput" rows="2" placeholder="Ask: Why is today stressful for me?"></textarea>
+          <button id="sendBtn" class="btn primary">Send</button>
+        </div>
+      </section>
+
+      <aside class="panel analytics">
+        <h2>Telemetry</h2>
+        <pre id="metaOut" class="status-box">No turn yet.</pre>
+        <label>Report Email
+          <input id="reportEmail" type="email" placeholder="you@example.com" />
+        </label>
+        <button id="reportBtn" class="btn primary">End Session + Send Report</button>
+        <pre id="reportOut" class="status-box">No report sent yet.</pre>
+      </aside>
+    </section>
+  </main>
+
+  <script src="/ui/static/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,92 @@
+{
+  "Sun": {
+    "nature": "Benefic (when well-placed)",
+    "represents": "Identity, ego, self-expression, vitality, father, authority, government.",
+    "strong_influence": "When the Sun is strong in your chart, you exude confidence, leadership, and a clear sense of purpose. Career success and recognition come naturally.",
+    "weak_influence": "A weak Sun may lead to low self-esteem, lack of direction, conflicts with authority figures, and health issues related to bones and heart.",
+    "career_impact": "The Sun governs authority and leadership. Its favorable transit brings promotions, recognition from superiors, and success in government-related matters.",
+    "love_impact": "Sun influences ego in relationships. A well-placed Sun brings mutual respect, while an afflicted Sun creates power struggles and dominance issues.",
+    "health_impact": "Governs heart, spine, eyes, and overall vitality. Sun-related health issues include heart problems, eye weakness, and bone disorders.",
+    "remedies": "Offer water to the Sun at sunrise, wear Ruby gemstone, chant Surya mantra, practice Surya Namaskar."
+  },
+  "Moon": {
+    "nature": "Benefic",
+    "represents": "Emotions, inner world, intuition, nurturing energy, mother, mind, public image.",
+    "strong_influence": "A strong Moon gives emotional stability, strong intuition, good memory, caring nature, and popularity among people.",
+    "weak_influence": "A weak Moon leads to emotional instability, anxiety, depression, mood swings, and difficulty in relationships with mother.",
+    "career_impact": "Moon governs public-facing roles. Favorable Moon transits bring popularity, good rapport with colleagues, and success in hospitality, nursing, or creative fields.",
+    "love_impact": "The Moon is the primary significator of emotions in love. Strong Moon brings emotional depth and nurturing in relationships. Weak Moon creates mood-driven conflicts.",
+    "health_impact": "Governs mind, blood, chest, and fluids in the body. Moon-related issues include mental health problems, sleep disorders, and water retention.",
+    "remedies": "Wear Pearl gemstone, drink water in silver glass, practice meditation on full moon nights, chant Chandra mantra."
+  },
+  "Mars": {
+    "nature": "Malefic",
+    "represents": "Ambition, drive, assertiveness, conflict, courage, siblings, property, surgery.",
+    "strong_influence": "Strong Mars gives tremendous courage, physical strength, competitive spirit, and ability to overcome obstacles. Excellent for athletes and entrepreneurs.",
+    "weak_influence": "Weak Mars leads to lack of motivation, physical weakness, inability to stand up for oneself, and blood-related health issues.",
+    "career_impact": "Mars governs action and competition. Its strong transit brings energy for new projects, courage to take risks, and success in technical or physical careers.",
+    "love_impact": "Mars represents passion and physical attraction. Strong Mars brings exciting romance but can also create arguments. Manglik dosha (Mars in 1st, 4th, 7th, 8th, or 12th house) needs attention in marriage compatibility.",
+    "health_impact": "Governs blood, muscles, head, and energy levels. Mars-related issues include accidents, surgeries, inflammation, and blood pressure problems.",
+    "remedies": "Wear Red Coral gemstone, chant Hanuman Chalisa on Tuesdays, donate red items, practice physical exercise."
+  },
+  "Venus": {
+    "nature": "Benefic",
+    "represents": "Love, harmony, relationships, art, beauty, luxury, marriage, creative expression.",
+    "strong_influence": "Strong Venus brings artistic talent, harmonious relationships, financial prosperity through luxury goods, and a charming personality.",
+    "weak_influence": "Weak Venus leads to relationship problems, lack of artistic appreciation, financial difficulties, and issues with reproductive health.",
+    "career_impact": "Venus governs arts, entertainment, luxury, and beauty industries. Its favorable transit brings creative opportunities, financial gains, and pleasant work relationships.",
+    "love_impact": "Venus is THE planet of love and romance. Strong Venus brings deep romantic connections, marriage prospects, and harmony. Weak Venus creates dissatisfaction, infidelity, and inability to commit.",
+    "health_impact": "Governs reproductive system, kidneys, throat, and skin. Venus-related issues include kidney problems, diabetes, skin diseases, and hormonal imbalances.",
+    "remedies": "Wear Diamond or White Sapphire, chant Venus mantra on Fridays, donate white items, appreciate art and beauty."
+  },
+  "Mercury": {
+    "nature": "Neutral (takes nature of associated planets)",
+    "represents": "Communication, logic, travel, intelligence, business, education, writing.",
+    "strong_influence": "Strong Mercury gives sharp intellect, excellent communication skills, business acumen, writing talent, and success in education.",
+    "weak_influence": "Weak Mercury leads to communication problems, poor decision-making, learning difficulties, skin issues, and nervous disorders.",
+    "career_impact": "Mercury governs communication and commerce. Its strong transit brings business opportunities, successful negotiations, and clarity in decision-making.",
+    "love_impact": "Mercury influences communication in relationships. Strong Mercury brings understanding and intellectual bonding. Weak Mercury creates misunderstandings and arguments.",
+    "health_impact": "Governs nervous system, skin, lungs, and intestines. Mercury-related issues include speech disorders, skin diseases, respiratory problems, and anxiety.",
+    "remedies": "Wear Emerald gemstone, chant Budh mantra on Wednesdays, donate green items, practice mindfulness and clear communication."
+  },
+  "Jupiter": {
+    "nature": "Benefic (greatest benefic)",
+    "represents": "Wisdom, growth, fortune, knowledge, spirituality, teachers, expansion, dharma.",
+    "strong_influence": "Strong Jupiter brings wisdom, good fortune, spiritual growth, wealth, success in education, and respect in society. It is the most auspicious planet.",
+    "weak_influence": "Weak Jupiter leads to lack of faith, poor judgment, financial losses, liver problems, and difficulty finding good mentors.",
+    "career_impact": "Jupiter governs growth and expansion. Its favorable transit brings promotions, foreign opportunities, success in teaching/law/finance, and overall career growth.",
+    "love_impact": "Jupiter blesses relationships with loyalty, understanding, and growth. Strong Jupiter brings a wise and supportive partner. Weak Jupiter may delay marriage or bring mismatched values.",
+    "health_impact": "Governs liver, fat metabolism, and growth. Jupiter-related issues include liver diseases, obesity, diabetes, and tumors.",
+    "remedies": "Wear Yellow Sapphire, chant Guru mantra on Thursdays, respect teachers and elders, donate yellow items, visit temples."
+  },
+  "Saturn": {
+    "nature": "Malefic (but karmic teacher)",
+    "represents": "Discipline, responsibility, boundaries, lessons, karma, delays, hard work, justice.",
+    "strong_influence": "Strong Saturn gives discipline, perseverance, organizational ability, and eventual success through hard work. Saturn rewards patience and integrity.",
+    "weak_influence": "Weak Saturn brings delays, obstacles, chronic health issues, depression, and karmic debts. Sade Sati (7.5 year Saturn transit) is a particularly challenging period.",
+    "career_impact": "Saturn governs structure and discipline. Its transit can bring both challenges (delays, restructuring) and rewards (promotions through merit, long-term stability). Saturn demands hard work before granting success.",
+    "love_impact": "Saturn in love brings commitment and longevity but can also create distance, delays in marriage, and emotional coldness. Saturn teaches patience in relationships.",
+    "health_impact": "Governs bones, joints, teeth, and chronic conditions. Saturn-related issues include arthritis, knee problems, depression, and chronic fatigue.",
+    "remedies": "Wear Blue Sapphire (with caution), chant Shani mantra on Saturdays, serve the poor and elderly, donate black items, practice patience."
+  },
+  "Rahu": {
+    "nature": "Malefic (shadow planet)",
+    "represents": "Obsession, illusion, foreign connections, unconventional paths, technology, sudden changes.",
+    "strong_influence": "Strong Rahu gives success in foreign lands, technology careers, unconventional thinking, and ability to manipulate circumstances in your favor.",
+    "weak_influence": "Weak Rahu brings confusion, addiction, deception, fear, phobias, and sudden unexpected setbacks.",
+    "career_impact": "Rahu governs technology, foreign connections, and unconventional careers. Its transit can bring sudden opportunities or sudden disruptions.",
+    "love_impact": "Rahu creates intense but often complicated romantic attractions. It may bring cross-cultural relationships or unconventional partnerships.",
+    "health_impact": "Governs mysterious illnesses, poisoning, and mental confusion. Rahu-related issues include unexplained diseases, addiction, and anxiety disorders.",
+    "remedies": "Wear Hessonite Garnet, chant Rahu mantra, donate to homeless, avoid intoxicants, practice grounding meditation."
+  },
+  "Ketu": {
+    "nature": "Malefic (shadow planet, spiritual)",
+    "represents": "Spirituality, detachment, past lives, moksha, mysticism, isolation, healing.",
+    "strong_influence": "Strong Ketu gives spiritual insight, healing abilities, detachment from material world, and deep intuitive wisdom.",
+    "weak_influence": "Weak Ketu brings confusion about life purpose, lack of direction, mysterious health issues, and difficulty fitting into society.",
+    "career_impact": "Ketu governs spiritual pursuits, research, and investigative work. Its transit may bring dissatisfaction with material career and push toward spiritual growth.",
+    "love_impact": "Ketu creates detachment in relationships. It may bring karmic connections but also emotional distance and difficulty in maintaining long-term bonds.",
+    "health_impact": "Governs mysterious ailments, surgeries, and spiritual crises. Ketu-related issues include unexplained pain, digestive problems, and spiritual emergencies.",
+    "remedies": "Wear Cat's Eye gemstone, chant Ketu mantra, practice meditation, donate blankets, feed stray dogs."
+  }
+}
